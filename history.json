@@ -124,5 +124,14 @@
     "channelId": "1442262376291500042",
     "userMessage": "go kick it",
     "botResponse": "Go kick it The ball https://cdn.discordapp.com/attachments/1442262376291500042/1444333599204835439/Screenshot_2025-11-11-19-11-04-370_com.zhiliaoapp.musically-edit.jpg?ex=692c53fc&is=692b027c&hm=7d5c51688408fbe911550e5135368ec53b69c7ef2d2f19485cc8dba8ec4ce4bd&"
+  },
+  {
+    "timestamp": 1796828457238,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "how do you know this",
+    "botResponse": "i’m just a bot reading the text you send and replying in the style you set up. nothing special on my side."
   }
 ]
