@@ -16,5 +16,14 @@
     "channelId": "1442262376291500042",
     "userMessage": "who are you",
     "botResponse": "i’m botto, the server’s cat‑bot. how can i help?"
+  },
+  {
+    "timestamp": 1796802131021,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "what day is it today",
+    "botResponse": "it's december 9th, 2026."
   }
 ]
