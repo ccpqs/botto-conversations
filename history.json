@@ -52,5 +52,14 @@
     "channelId": "1442262376291500042",
     "userMessage": "how are you",
     "botResponse": "i’m good, just waiting for the next meme drop. you?"
+  },
+  {
+    "timestamp": 1796797123557,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "what are the chances for the pirate token",
+    "botResponse": "chances: normal 1‑in‑137 500 per chest. final treasure hour on dec 5 2026 boosts 10× to 1‑in‑13 750. outside those windows it stays super rare. source: games.gg guide."
   }
 ]
