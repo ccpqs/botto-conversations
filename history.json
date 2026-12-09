@@ -25,5 +25,14 @@
     "channelId": "1442262376291500042",
     "userMessage": "what day is it today",
     "botResponse": "it's december 9th, 2026."
+  },
+  {
+    "timestamp": 1796802136940,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "who am i",
+    "botResponse": "you’re aye shibar, the user with username manadite. i’m not sure if that’s all you want to know. let me know if you need more detail."
   }
 ]
