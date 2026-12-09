@@ -43,5 +43,14 @@
     "channelId": "1442262376291500042",
     "userMessage": "hi",
     "botResponse": "hey 👋 how's it going?"
+  },
+  {
+    "timestamp": 1796820772538,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "what do you remember",
+    "botResponse": "i said hello and asked how you were."
   }
 ]
