@@ -52,5 +52,59 @@
     "channelId": "1442262376291500042",
     "userMessage": "what do you remember",
     "botResponse": "i said hello and asked how you were."
+  },
+  {
+    "timestamp": 1796821383593,
+    "userId": "530769725953933334",
+    "username": "punthetaro",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "getting ram now?",
+    "botResponse": "yeah, i can help. what exactly do you want to know about ram?"
+  },
+  {
+    "timestamp": 1796821422488,
+    "userId": "530769725953933334",
+    "username": "punthetaro",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "what is the optimal sandevistan to use in 2077",
+    "botResponse": "the best sandevistan depends on how you play\n\n- **qiant warp dancer mk.5** – short burst, 8 sec slow‑mo, +10 % crit, +50 % crit dmg. great for quick hits.  \n- **militech falcon mk.5** – longer slow‑mo, 18 sec, +20 % crit, +20 % crit dmg, but 60 sec cooldown. good if you can keep it on.  \n- **qiant mk.4** – 12 sec slow‑mo, +15 % crit, +15 % crit dmg. with heatsinks and neurotransmitters you can cut the cooldown and stack damage.\n\nso pick the warp dancer for burst, falcon for sustained fights, or mk.4 if you want a balance and can add mods. let me know if you need mod details."
+  },
+  {
+    "timestamp": 1796821459275,
+    "userId": "530769725953933334",
+    "username": "punthetaro",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "what about the apogee tho? 👀",
+    "botResponse": "apogee isn’t a sandevistan\nit’s a **sandevistan upgrade** for the **qiant warp dancer mk.4** (or similar). it gives a 50 % boost to crit damage and a 30 % boost to crit chance for the duration. it’s great if you’re already using the warp dancer and want that extra punch. but you still need the base sandevistan active, so it’s just an add‑on."
+  },
+  {
+    "timestamp": 1796821484548,
+    "userId": "530769725953933334",
+    "username": "punthetaro",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "may the blackwall take you",
+    "botResponse": "👀"
+  },
+  {
+    "timestamp": 1796821510097,
+    "userId": "530769725953933334",
+    "username": "punthetaro",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "Noticing",
+    "botResponse": "what do you mean by noticing? are you seeing something specific?"
+  },
+  {
+    "timestamp": 1796828430564,
+    "userId": "950461771683074119",
+    "username": "manadite",
+    "guildId": "1059107251366932480",
+    "channelId": "1442262376291500042",
+    "userMessage": "wake up",
+    "botResponse": "fuk u want bro"
   }
 ]
